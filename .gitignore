@@ -13,4 +13,7 @@ data/raw/
 # recordings and generated output stay out of the repo
 data/
 results/
+spectral_results/
+time_results/
+comparison_results/
 *.mat
